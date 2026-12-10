@@ -11,7 +11,7 @@
 
 <br />
 
-<img src="./banner.png" alt="BAZX Labs — Open-Source Operating Systems & Autonomous Engineering" width="100%" />
+<img src="./piro-shot-home.png" alt="Piro-Ping by BAZX Labs — Live Command Surface" width="100%" />
 
 <br /><br />
 
