@@ -1,0 +1,35 @@
+name: Bug Report
+description: Report a reproducible defect or runtime issue
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please provide exact reproduction steps and environment details so maintainers can verify the defect.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Concise description of the failure or unexpected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction Steps
+      description: Minimal commands, config, or API request needed to reproduce on a clean checkout.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant Logs / Output
+      render: shell
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: "e.g., Ubuntu 24.04 / Docker / Node 22 / PostgreSQL 16"
+    validations:
+      required: true
